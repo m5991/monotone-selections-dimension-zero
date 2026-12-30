@@ -1,0 +1,29 @@
+Output of our run on 30 December 2026 (Lean 4.36.0, Mathlib v4.36.0).
+
+$ ./check/run.sh --no-cache-get
+== 1. Lean: compile the file and print the axioms
+⚠ [18250/18252] Built MonotoneSelections (13s)
+warning: MonotoneSelections.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: MonotoneSelections.lean:1446:0: 'MonotoneDimension.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MonotoneSelections.lean:1447:0: 'MonotoneDimension.stronglyZeroDimensional_of_monotoneSelection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MonotoneSelections.lean:1448:0: 'MonotoneDimension.sorgenfreyWellOrderable_iff_stronglyZeroDimensional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: MonotoneSelections.lean:1449:0: 'MonotoneDimension.problem_388_iff_question_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MonotoneSelections.lean:1450:0: 'MonotoneDimension.stronglyZeroDimensional_iff_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18251/18252] Ran MonotoneSelections:irArts
+warning: MonotoneSelections.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18252 jobs).
+== 2. Lean's own kernel again, reading the compiled file (leanchecker-paranoid)
+accepted
+== 3. nanoda, an independent kernel written in Rust, on the exported proof
+Checked 17381 declarations with no errors
+The statements as nanoda reads them are in check/nanoda_statements.txt
+
+$ python3 check/definitions.py Chapter17.lean
+IsSelection: identical
+HasSelection: identical
+closedFamily: identical
+SorgenfreyWellOrderable: identical

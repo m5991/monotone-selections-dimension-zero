@@ -1,0 +1,6 @@
+Continuous monotone selections and dimension zero
+
+This repository contains four definitions (IsSelection, HasSelection, closedFamily, SorgenfreyWellOrderable)
+copied unchanged from Formal Conjectures, https://github.com/google-deepmind/formal-conjectures,
+file FormalConjectures/Books/OpenProblemsInTopologyII/Chapter17.lean,
+Copyright 2026 The Formal Conjectures Authors, Apache License, Version 2.0.
