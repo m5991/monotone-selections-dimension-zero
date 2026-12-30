@@ -10,7 +10,9 @@ General Topology II):
 > continuous selection for `F(X)`?
 
 This repository answers the question for **monotone** selections, that is, for selections with
-`f(S) = f(T)` whenever `S ⊆ T` and `f(T) ∈ S`: there is no such space. The full question stays open.
+`f(S) = f(T)` whenever `S ⊆ T` and `f(T) ∈ S`: there is no such space.
+The answer to the full question is yes: see [closed-set-selection-positive-dimension](https://github.com/m5991/closed-set-selection-positive-dimension)
+(30 December 2026). The selection there is not monotone, and by the theorem here it cannot be.
 
 **What is proved**
 
@@ -22,11 +24,13 @@ This repository answers the question for **monotone** selections, that is, for s
   4. `X` is homeomorphic to a closed subspace of `D^ℕ` for some discrete space `D`.
 
   The new part is that 1 and 2 imply `dim X = 0`. The other parts are known.
-* **Two open questions are one.** Question 9 of the same chapter (Problem 388 in the numbering of the book)
+* **Two questions are one.** Question 9 of the same chapter (Problem 388 in the numbering of the book)
   asks whether every space with a continuous selection for `F(X)` is Sorgenfrey well-orderable. By the
   theorem, and by a theorem of van Mill, Pelant and Pol on completeness, Question 9 and Question 15 are
   equivalent for metrizable spaces with a base of clopen sets: all such spaces with a continuous selection
   for `F(X)` are Sorgenfrey well-orderable if and only if all of them satisfy `dim X = 0`.
+  Neither holds: see [closed-set-selection-positive-dimension](https://github.com/m5991/closed-set-selection-positive-dimension).
+  For general spaces Question 9 was already answered with no; the credits are on that page.
 
 **How.** Fix an open cover and call a set good if it has a partition into small relatively open pieces.
 The main step shows that an initial segment without greatest element is good if all its proper closed
@@ -81,7 +85,8 @@ python3 check/definitions.py
 * For selections on pairs of points the answer is different: a metrizable space with a base of clopen
   sets, `dim X > 0` and a linear order with open rays is in the public collection
   [solved-conjectures](https://github.com/1337isnot1337/solved-conjectures/tree/main/results/weak-selections-metrizable)
-  (27 December 2026). Its authors remark that the question for `F(X)` stays open.
+  (27 December 2026). Its authors remark that the question for `F(X)` stays open; it is
+  answered in [closed-set-selection-positive-dimension](https://github.com/m5991/closed-set-selection-positive-dimension).
 
 ## How this was made
 

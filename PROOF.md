@@ -45,7 +45,8 @@ metrizable, `ind X = 0` and `F(X)` has a continuous monotone selection, then `di
 **Corollary 3.** Let `X` be a nonempty completely metrizable space with `ind X = 0`. Then `X` is
 Sorgenfrey well-orderable if and only if `dim X = 0`.
 
-Corollary 3 connects two open questions of [GN07]. Question 9 there (Problem 388 in the numbering of the
+Corollary 3 connects two questions of [GN07]; both are answered in
+https://github.com/m5991/closed-set-selection-positive-dimension (30 December 2026). Question 9 there (Problem 388 in the numbering of the
 book) asks: if `F(X)` has a continuous selection, is `X` Sorgenfrey well-orderable? A metrizable space
 with a continuous selection for `F(X)` is completely metrizable, by a theorem of van Mill, Pelant and Pol
 [MPP]. So **for metrizable spaces with `ind X = 0` the two questions are the same question:** all such
